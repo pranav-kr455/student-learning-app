@@ -4,8 +4,8 @@ A full-stack Learning Management System (LMS) built with React, Django REST Fram
 
 ## 🚀 Live Demo & Track Info
 - **Track:** Track A & B (Full-Stack)
-- **Frontend Live URL:** [Insert Your Deployed Frontend URL]
-- **Backend API URL:** [Insert Your Deployed Backend URL]
+- **Frontend Live URL:** https://student-learning-app-gamma.vercel.app
+- **Backend API URL:** https://student-learning-api.onrender.com
 
 ### Test Credentials
 | Role | Username | Password | Notes |
